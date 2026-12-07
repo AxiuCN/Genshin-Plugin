@@ -5,6 +5,7 @@
 ## 现状
 
 - 活跃分支 **`main`**；`master` 停在 2026-11-03，不要往它上面做事。
+- **B 层已落地（2026-12-08）**：`apps/` 已删除，`model/` 只剩 9 个转发桩（`gsCfg` / `user` / `gachaLog` / `base` + `mys/{NoteUser,MysUser,MysApi,MysInfo,DailyCache}`），实现全在 Axiu `compat/`。
 - 本仓库**不维护文档**：`docs/` 已随退役删除（`docs/private/` 仍是不入库的本机笔记），所有说明在 Axiu-Plugin 的 `docs/`。
 - 施工图（哪条命令删掉后还有没有人回答、类与命令怎么分档）在 Axiu-Plugin `docs/命令归属与B层删除范围.md`。
 

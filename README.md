@@ -1,6 +1,6 @@
 # Genshin-Plugin / 原神插件
 
-> **现状（2026-12-08 起）**：本仓库正在退化为 [Axiu-Plugin](https://github.com/AxiuCN/Axiu-Plugin) 的模型附属——命令逐步移交 Axiu，最终 `main` 只保留 `model/` 转发层。
+> **现状（2026-12-08 起）**：本仓库**已**退化为 [Axiu-Plugin](https://github.com/AxiuCN/Axiu-Plugin) 的模型附属——`apps/` 已删除，`main` 只保留 `model/` 转发桩（9 个），命令全部由 Axiu 提供。
 >
 > **本仓库不再维护文档**：命令说明、账号体系、签到、抽卡等一律看 Axiu-Plugin 的 `docs/`；本仓库只留本 README 与 `AGENTS.md`。
 
