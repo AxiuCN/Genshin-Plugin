@@ -10,14 +10,14 @@ TRSS-Yunzai v3 的原神 / 星铁 / 绝区零米游社数据层，提取自 [Mia
 
 ## 安装
 
-在 Yunzai 根目录执行：
+请先安装含 `compat/` 的 Axiu-Plugin 3.x（发版前使用对应的 `dev` 候选版）到 `plugins/Axiu-Plugin`，目录名区分大小写。转发层无法独立运行。停机备份原 `plugins/genshin`、用户数据库及配置后，在 Yunzai 根目录执行：
 
 ```bash
 git clone --depth=1 https://github.com/AxiuCN/Genshin-Plugin.git ./plugins/genshin/
 ```
 
 > 分支用 `main`（`master` 是 2026-11-03 的旧分支，已停止更新）。
-> 如果已有旧版 `genshin` 插件，请先删除或备份。
+> 请恢复原 `config/` 后再启动。切换后原有抽卡模拟、充值记录、公告命令不再提供。回滚时停机并一并恢复原插件目录、配置和数据库。
 
 ## 文档在哪
 

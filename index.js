@@ -7,7 +7,12 @@
  */
 
 logger.info('----Genshin-Plugin（转发门面）----')
-logger.info('[Genshin-Plugin] 已退化为 Axiu-Plugin 的模型转发层，命令由 Axiu-Plugin 提供')
+try {
+  await import('../Axiu-Plugin/compat/mys/mysInfo.js')
+  logger.info('[Genshin-Plugin] 模型已加载，命令由 Axiu-Plugin 提供')
+} catch (err) {
+  logger.error(`[Genshin-Plugin] 模型加载失败（${err.code || err.name}）。请安装含 compat 的 Axiu-Plugin 3.x 到 plugins/Axiu-Plugin，检查目录大小写及框架依赖后重启`)
+}
 
 /** 不注册任何命令 */
 export const apps = {}
